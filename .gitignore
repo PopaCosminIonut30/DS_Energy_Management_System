@@ -1,0 +1,23 @@
+# Fișiere specifice IDE
+.idea/
+.vscode/
+*.iml
+
+# Fișiere de build Java/Maven
+target/
+.mvn/
+*.jar
+*.war
+
+# Fișiere de build Node.js (Frontend)
+node_modules/
+build/
+.npm/
+npm-debug.log
+
+# Fișiere de sistem
+.DS_Store
+Thumbs.db
+
+# Log-uri
+*.log
